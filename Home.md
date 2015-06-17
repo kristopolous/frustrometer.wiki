@@ -9,3 +9,6 @@ In a vocabulary based approach, the nuances of a semantic abrasiveness is lost.
 
 -----
 
+A rough sketch of what's needed.
+
+There should be a multi-pronged approach to aggregate classification.  Some of the keyword systems that are used here are [viterbi](https://en.wikipedia.org/wiki/Viterbi_algorithm) and perhaps [this paper](http://www.aclweb.org/anthology/P07-1055). More generally, we are talking about ensemble learning.
